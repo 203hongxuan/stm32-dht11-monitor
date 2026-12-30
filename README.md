@@ -1,6 +1,3 @@
-# dh11-sensor-monitor
-dh11-sensor-monitor
-
 # STM32 DHT11 温湿度监测
 
 ## 当前进度
